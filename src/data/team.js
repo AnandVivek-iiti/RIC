@@ -95,7 +95,7 @@ export const HEADS = [
       },
       {
         name: "Nainika Baheti",
-        image: "/team/nainika-baheti.jpg",
+        image: "/team/nainika.jpg",
         team: "Outreach",
         position: "Member",
         roll: "CE260004031",
