@@ -173,7 +173,7 @@ export default function Hero() {
           transition={{ duration: 0.9, delay: 1.3, ease: EASE }}
           className="mt-9 flex flex-wrap items-center justify-center gap-4"
         >
-          <Button href="#register" arrow>
+          <Button to="/registration" arrow>
             Register Now
           </Button>
           <Button href="#themes" variant="ghost">

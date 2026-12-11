@@ -63,7 +63,11 @@ export const PARTNERS = {
 export const RESOURCES = [
   { label: "RIC'27 Brochure", soon: true },
   { label: "Paper Submission", soon: true },
-  { label: "Register Now", soon: true },
+  {
+    label: "Register Now",
+    to: "/registration",
+    soon: true,
+  },
   { label: "Conference Schedule", soon: true },
   { label: "Inauguration Schedule", soon: true },
 ];

@@ -5,6 +5,7 @@ import { ArrowUpRight, Handshake, MessagesSquare } from "lucide-react";
 import Hero from "../../components/home/Hero";
 import FeaturedEvents from "../../components/home/FeaturedEvents";
 import TracksShowcase from "../../components/home/TracksShowcase";
+import Countdown from "../../components/home/Countdown";
 import Marquee from "../../components/common/Marquee/Marquee";
 import Reveal from "../../components/common/Reveal/Reveal";
 import SplitText from "../../components/common/SplitText/SplitText";
@@ -96,7 +97,19 @@ function ResourceList({ title, items }) {
             key={item.label}
             className="home-row flex items-center justify-between gap-4 border-b border-chalk/10 py-5"
           >
-            <span className="font-sub text-lg text-chalk">{item.label}</span>
+            {item.to ? (
+              <Link
+                to={item.to}
+                className="font-sub text-lg text-chalk
+                           transition-colors hover:text-amber"
+              >
+                {item.label}
+              </Link>
+            ) : (
+              <span className="font-sub text-lg text-chalk">
+                {item.label}
+              </span>
+            )}
             {item.soon && <TagChip accent="#8CF0F2">Coming soon</TagChip>}
           </li>
         ))}
@@ -157,6 +170,8 @@ export default function Home() {
       <Hero />
 
       <Marquee items={marqueeItems} />
+
+      <Countdown />
 
       <StatsStrip />
 
@@ -281,10 +296,12 @@ export default function Home() {
               <p className="mx-auto mt-8 max-w-md text-lg text-slate-300">
                 Registration and submissions open soon. Reach out to join the programme.
               </p>
-              <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-                <Button to="/contact" arrow>
-                  Contact Us
+              <div className="mt-10 flex flex-wrap items-center
+                              justify-center gap-4">
+                <Button to="/registration" arrow>
+                  Register Now
                 </Button>
+
                 <Button to="/events" variant="ghost">
                   View Events
                 </Button>

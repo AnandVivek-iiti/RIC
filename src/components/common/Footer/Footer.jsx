@@ -50,6 +50,16 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  to="/registration"
+                  className="inline-block py-1 text-amber
+                             transition-all duration-300
+                             hover:translate-x-1 hover:text-amber-light"
+                >
+                  Register Now
+                </Link>
+              </li>
             </ul>
           </nav>
 
@@ -71,6 +81,16 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  to="/registration"
+                  className="inline-block py-1 text-amber
+                             transition-all duration-300
+                             hover:translate-x-1 hover:text-amber-light"
+                >
+                  Register Now
+                </Link>
+              </li>
             </ul>
           </nav>
 

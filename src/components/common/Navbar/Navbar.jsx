@@ -3,6 +3,7 @@ import { NavLink, useLocation } from "react-router-dom";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { NAV_LINKS, SITE } from "../../../utils/constants";
 import Logo from "../Logo/Logo";
+import Button from "../Button/Button";
 
 const EASE = [0.22, 1, 0.36, 1];
 
@@ -31,7 +32,7 @@ export default function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 flex justify-center px-3 pt-3 sm:pt-4">
       <motion.nav
         initial={{ y: -60, opacity: 0 }}
-        animate={{ y: 0, opacity: 1, maxWidth: scrolled ? 780 : 1152 }}
+        animate={{ y: 0, opacity: 1, maxWidth: scrolled ? 960 : 1152 }}
         transition={{ duration: 0.7, ease: EASE, delay: 0.2 }}
         className="relative z-50 flex h-14 w-full items-center justify-between rounded-full px-3 pl-5"
       >
@@ -80,6 +81,16 @@ export default function Navbar() {
             </li>
           ))}
         </ul>
+
+        <div className="hidden shrink-0 md:block">
+          <Button
+            to="/registration"
+            magnetic={false}
+            className="!px-4 !py-2 !text-xs"
+          >
+            Register Now
+          </Button>
+        </div>
 
         <button
           type="button"
@@ -138,6 +149,21 @@ export default function Navbar() {
                 </motion.li>
               ))}
             </ul>
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.5 }}
+              className="mt-8"
+            >
+              <Button
+                to="/registration"
+                magnetic={false}
+                onClick={() => setOpen(false)}
+                arrow
+              >
+                Register Now
+              </Button>
+            </motion.div>
             <p className="mt-10 font-mono text-xs uppercase tracking-[0.25em] text-slate-500">
               {SITE.fullName} {SITE.year}
             </p>
