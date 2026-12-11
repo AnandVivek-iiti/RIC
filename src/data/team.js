@@ -209,7 +209,7 @@ export const HEADS = [
   },
   {
     name: "Vaidehi NitinKumar Bhosale",
-    image: "/team/vaidehi-nitinkumar-bhosale.jpeg",
+    image: "/team/vaidehi.HEIC",
     team: "Events (PG)",
     position: "Head",
     roll: "2502171026",
